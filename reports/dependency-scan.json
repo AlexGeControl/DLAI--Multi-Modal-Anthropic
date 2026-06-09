@@ -1,0 +1,27 @@
+{
+  "scanned_root": "/home/yaoge/Workspace/CMU-LTI/DeepLearning.AI/05-Multi-Modal-API-by-Anthropic/raw/assignments",
+  "files_seen": {
+    "pyproject.toml": 0,
+    "requirements.txt": 6,
+    "uv.lock": 0,
+    "py": 5,
+    "ipynb": 5
+  },
+  "python_runtime": [],
+  "declared_dependencies": {
+    "python-dotenv": "==1.0.1",
+    "anthropic": "==0.42.0"
+  },
+  "locked_versions": {},
+  "third_party_imports": [
+    "IPython",
+    "anthropic",
+    "dotenv",
+    "helper",
+    "mimetypes"
+  ],
+  "declared_but_never_imported": [
+    "python-dotenv"
+  ],
+  "version_sensitive_signals": {}
+}

@@ -1,0 +1,117 @@
+{
+  "platform": "deeplearning.ai",
+  "course_slug": "building-toward-computer-use-with-anthropic",
+  "course_name": "Building toward Computer Use with Anthropic",
+  "course_id": 1039,
+  "type": "short_course",
+  "total_duration_seconds": 5862,
+  "compiled_at": "2026-06-09T22:21:26",
+  "sandbox_url_sample": "https://s172-29-60-246p8888.lab-aws-production.deeplearning.ai",
+  "assignment_file_counts": {
+    "file": 16,
+    "notebook": 5,
+    "dir": 8
+  },
+  "lessons": [
+    {
+      "index": 1,
+      "slug": "a6k0z",
+      "name": "Introduction",
+      "type": "video",
+      "video_id": 631,
+      "program_id": null,
+      "duration_seconds": 232,
+      "transcript": "01-introduction.md"
+    },
+    {
+      "index": 2,
+      "slug": "gi7jq",
+      "name": "Overview",
+      "type": "video",
+      "video_id": 632,
+      "program_id": null,
+      "duration_seconds": 457,
+      "transcript": "02-overview.md"
+    },
+    {
+      "index": 3,
+      "slug": "yldsj",
+      "name": "Working with the API",
+      "type": "video_notebook",
+      "video_id": 633,
+      "program_id": 46001,
+      "duration_seconds": 924,
+      "transcript": "03-working-with-the-api.md"
+    },
+    {
+      "index": 4,
+      "slug": "zrgb6",
+      "name": "Multimodal Requests",
+      "type": "video_notebook",
+      "video_id": 634,
+      "program_id": 46002,
+      "duration_seconds": 743,
+      "transcript": "04-multimodal-requests.md"
+    },
+    {
+      "index": 5,
+      "slug": "kmnd5",
+      "name": "Real World Prompting",
+      "type": "video_notebook",
+      "video_id": 635,
+      "program_id": 46003,
+      "duration_seconds": 1040,
+      "transcript": "05-real-world-prompting.md"
+    },
+    {
+      "index": 6,
+      "slug": "oh95z",
+      "name": "Prompt Caching",
+      "type": "video_notebook",
+      "video_id": 636,
+      "program_id": 46004,
+      "duration_seconds": 772,
+      "transcript": "06-prompt-caching.md"
+    },
+    {
+      "index": 7,
+      "slug": "mshe8",
+      "name": "Tool Use",
+      "type": "video_notebook",
+      "video_id": 637,
+      "program_id": 46005,
+      "duration_seconds": 1059,
+      "transcript": "07-tool-use.md"
+    },
+    {
+      "index": 8,
+      "slug": "ljun5",
+      "name": "Computer Use",
+      "type": "video",
+      "video_id": 638,
+      "program_id": null,
+      "duration_seconds": 619,
+      "transcript": "08-computer-use.md"
+    },
+    {
+      "index": 9,
+      "slug": "f1nqq",
+      "name": "Conclusion",
+      "type": "video",
+      "video_id": 630,
+      "program_id": null,
+      "duration_seconds": 16,
+      "transcript": "09-conclusion.md"
+    },
+    {
+      "index": 10,
+      "slug": "h2pfe",
+      "name": "Quiz",
+      "type": "quiz",
+      "video_id": null,
+      "program_id": null,
+      "duration_seconds": 0,
+      "transcript": null
+    }
+  ]
+}
